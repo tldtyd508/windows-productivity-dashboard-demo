@@ -1,0 +1,7 @@
+.DS_Store
+bin/
+obj/
+*.user
+*.suo
+activity.log
+tasks.csv
